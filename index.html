@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for City Flow Puzzle.">
+  <title>City Flow Puzzle - Privacy Policy</title>
+  <style>
+    :root {
+      --sky: #eaf5fb;
+      --surface: rgba(255, 255, 255, 0.9);
+      --ink: #17324a;
+      --muted: #566f86;
+      --blue: #2876a7;
+      --blue-soft: #d9eef7;
+      --mint: #55aeab;
+      --border: rgba(69, 120, 148, 0.16);
+      --shadow: rgba(42, 89, 119, 0.1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: var(--ink);
+      font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+      background:
+        radial-gradient(circle at 8% 8%, rgba(85, 174, 171, 0.12), transparent 35rem),
+        radial-gradient(circle at 92% 4%, rgba(40, 118, 167, 0.12), transparent 28rem),
+        linear-gradient(155deg, #f7fcff 0%, var(--sky) 48%, #e1eff8 100%);
+      line-height: 1.62;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #16577e;
+    }
+
+    .shell {
+      width: min(880px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 22px 0 46px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .mark {
+      display: grid;
+      grid-template-columns: repeat(2, 11px);
+      gap: 4px;
+      width: 34px;
+      height: 34px;
+      padding: 4px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 5px 14px var(--shadow);
+    }
+
+    .mark span {
+      border-radius: 4px;
+      background: var(--blue);
+    }
+
+    .mark span:nth-child(2),
+    .mark span:nth-child(3) {
+      background: var(--mint);
+    }
+
+    .languages {
+      display: flex;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+
+    .languages button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 650;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .languages button[aria-pressed="true"] {
+      color: white;
+      background: var(--blue);
+    }
+
+    .hero,
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 14px 36px var(--shadow);
+      border-radius: 22px;
+    }
+
+    .hero {
+      padding: clamp(25px, 6vw, 42px);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin: 0 0 10px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      color: var(--blue);
+      background: var(--blue-soft);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 42px);
+      line-height: 1.16;
+      letter-spacing: 0;
+    }
+
+    .updated {
+      margin: 0 0 23px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .lead {
+      margin: 0;
+      font-size: 17px;
+      color: #304d64;
+    }
+
+    article {
+      padding: clamp(23px, 5vw, 38px);
+    }
+
+    section + section {
+      margin-top: 30px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 21px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: #304d64;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 21px;
+      color: #304d64;
+    }
+
+    li + li {
+      margin-top: 7px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      border-radius: 14px;
+      background: #f1f8fb;
+      color: #304d64;
+    }
+
+    .placeholder {
+      padding: 3px 8px;
+      border-radius: 6px;
+      color: #7b4228;
+      background: #fff0e5;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    footer {
+      padding: 22px 10px 0;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    [data-lang="zh"] {
+      display: none;
+    }
+
+    body.zh [data-lang="en"] {
+      display: none;
+    }
+
+    body.zh [data-lang="zh"] {
+      display: block;
+    }
+
+    span[data-lang="zh"] {
+      display: none;
+    }
+
+    body.zh span[data-lang="en"] {
+      display: none;
+    }
+
+    body.zh span[data-lang="zh"] {
+      display: inline;
+    }
+
+    @media (max-width: 560px) {
+      .shell {
+        width: min(100% - 22px, 880px);
+        padding-top: 14px;
+      }
+
+      header {
+        margin-bottom: 14px;
+      }
+
+      .brand {
+        font-size: 15px;
+      }
+
+      .languages button {
+        padding: 7px 11px;
+      }
+
+      .lead {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand" aria-label="City Flow Puzzle">
+        <span class="mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span>City Flow Puzzle</span>
+      </div>
+      <nav class="languages" aria-label="Select language">
+        <button id="english" type="button" aria-pressed="true">EN</button>
+        <button id="chinese" type="button" aria-pressed="false">中文</button>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow" data-lang="en">PRIVACY</p>
+      <p class="eyebrow" data-lang="zh">隐私</p>
+      <h1 data-lang="en">Privacy Policy</h1>
+      <h1 data-lang="zh">隐私政策</h1>
+      <p class="updated" data-lang="en">Effective date: May 27, 2026</p>
+      <p class="updated" data-lang="zh">生效日期：2026 年 5 月 27 日</p>
+      <p class="lead" data-lang="en">
+        City Flow Puzzle is a casual puzzle game. This policy explains what is stored on your
+        device and how optional rewarded advertising works.
+      </p>
+      <p class="lead" data-lang="zh">
+        City Flow Puzzle 是一款休闲解谜游戏。本政策说明游戏在设备本地保存的内容，以及可选激励广告的工作方式。
+      </p>
+    </div>
+
+    <article>
+      <section>
+        <h2 data-lang="en">Information Stored on Your Device</h2>
+        <h2 data-lang="zh">保存在您设备上的信息</h2>
+        <div data-lang="en">
+          <p>The game stores gameplay preferences and progress locally on your device so that you can continue playing. This may include:</p>
+          <ul>
+            <li>Completed and unlocked levels, best scores, total score and last played level.</li>
+            <li>Coins, power-ups, daily challenge completion and rewarded-ad reward counts.</li>
+            <li>Owned and selected vehicle, board, effect and exit skins.</li>
+            <li>Language, music, sound and haptic settings.</li>
+          </ul>
+          <p>This local save data is not uploaded to a City Flow Puzzle account or developer-operated server. Resetting the game or deleting the app may remove it.</p>
+        </div>
+        <div data-lang="zh">
+          <p>为了让您可以继续游玩，游戏会在您的设备本地保存游戏偏好与进度，可能包括：</p>
+          <ul>
+            <li>已完成和已解锁的关卡、最高分、总积分以及最近游玩的关卡。</li>
+            <li>金币、道具、每日挑战完成情况以及激励广告奖励次数。</li>
+            <li>已拥有和已选择的车辆、棋盘、特效与出口皮肤。</li>
+            <li>语言、音乐、音效和触感反馈设置。</li>
+          </ul>
+          <p>这些本地存档数据不会上传到 City Flow Puzzle 账号或由开发者运营的服务器。重置游戏或删除应用可能会移除这些数据。</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Optional Rewarded Advertising</h2>
+        <h2 data-lang="zh">可选的激励广告</h2>
+        <div data-lang="en">
+          <p>
+            City Flow Puzzle uses Google AdMob to offer optional rewarded advertisements. You
+            choose whether to view an ad in exchange for an in-game reward. The game does not
+            require viewing an advertisement to start or play levels.
+          </p>
+          <p>
+            Google Mobile Ads and its advertising partners may process information such as device
+            identifiers, IP address, approximate location derived from IP address, device and app
+            information, advertising interactions and diagnostic data, as permitted by your choices
+            and applicable law.
+          </p>
+        </div>
+        <div data-lang="zh">
+          <p>
+            City Flow Puzzle 使用 Google AdMob 提供可选的激励广告。您可以自行选择是否观看广告以获得游戏内奖励。
+            开始游戏或游玩关卡不要求必须观看广告。
+          </p>
+          <p>
+            根据您的选择及适用法律，Google Mobile Ads 及其广告合作方可能会处理设备标识符、IP 地址、
+            通过 IP 地址推断的大致位置、设备与应用信息、广告互动情况以及诊断数据。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Advertising Consent and Choices</h2>
+        <h2 data-lang="zh">广告同意与您的选择</h2>
+        <div data-lang="en">
+          <p>
+            Where required, the app uses Google's User Messaging Platform to request advertising
+            consent or provide privacy choices before ads are requested. When privacy options are
+            required for you, they are available from the game's Settings screen.
+          </p>
+          <p>
+            For more information about how Google handles information in advertising products, see
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>
+            and
+            <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>.
+          </p>
+        </div>
+        <div data-lang="zh">
+          <p>
+            在适用法规要求的地区，应用会使用 Google User Messaging Platform，在请求广告前获取广告同意或提供隐私选择。
+            当您需要管理隐私选项时，可在游戏的设置页面中找到相应入口。
+          </p>
+          <p>
+            如需了解 Google 如何在广告产品中处理信息，请查看
+            <a href="https://policies.google.com/privacy?hl=zh-CN" rel="noopener noreferrer">Google 隐私权政策</a>
+            以及
+            <a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN" rel="noopener noreferrer">使用 Google 服务的网站或应用如何共享信息</a>。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Data Sharing and Retention</h2>
+        <h2 data-lang="zh">数据共享与保留</h2>
+        <div data-lang="en">
+          <p>
+            The developer does not sell your personal information. Local gameplay data remains on
+            your device. Information processed by Google AdMob is handled by Google and its
+            partners under their policies and retention practices.
+          </p>
+        </div>
+        <div data-lang="zh">
+          <p>
+            开发者不会出售您的个人信息。本地游戏数据保留在您的设备上。由 Google AdMob 处理的信息，
+            将由 Google 及其合作方依照其政策与保留规则处理。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Children's Privacy</h2>
+        <h2 data-lang="zh">儿童隐私</h2>
+        <div data-lang="en">
+          <p>
+            City Flow Puzzle does not ask users to create an account or directly submit personal
+            information. If you are a parent or guardian and believe personal information relating
+            to a child has been processed in connection with this app, please contact us so the
+            concern can be reviewed.
+          </p>
+        </div>
+        <div data-lang="zh">
+          <p>
+            City Flow Puzzle 不要求用户创建账号，也不会要求用户直接提交个人信息。如果您是父母或监护人，
+            并认为与儿童有关的个人信息因本应用而被处理，请联系我们以便核查处理。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Changes to This Policy</h2>
+        <h2 data-lang="zh">本政策的变更</h2>
+        <div data-lang="en">
+          <p>
+            This Privacy Policy may be updated as the game or its services change. Updates will be
+            posted on this page with a revised effective date.
+          </p>
+        </div>
+        <div data-lang="zh">
+          <p>
+            本隐私政策可能随游戏或其服务变化而更新。更新后的内容会在本页面公布，并标注新的生效日期。
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2 data-lang="en">Contact</h2>
+        <h2 data-lang="zh">联系我们</h2>
+        <div data-lang="en">
+          <p>If you have questions about this Privacy Policy, contact the developer at:</p>
+          <div class="contact">
+            Email:
+            <span class="placeholder">REPLACE_WITH_YOUR_EMAIL_BEFORE_PUBLISHING</span>
+          </div>
+        </div>
+        <div data-lang="zh">
+          <p>如果您对本隐私政策有任何问题，请通过以下方式联系开发者：</p>
+          <div class="contact">
+            电子邮箱：
+            <span class="placeholder">发布前请替换为您的联系邮箱</span>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <footer>
+      <span data-lang="en">&copy; 2026 City Flow Puzzle. Privacy Policy.</span>
+      <span data-lang="zh">&copy; 2026 City Flow Puzzle. 隐私政策。</span>
+    </footer>
+  </main>
+
+  <script>
+    const englishButton = document.getElementById("english");
+    const chineseButton = document.getElementById("chinese");
+    const languageKey = "cityflowpuzzle-policy-language";
+
+    function setLanguage(language) {
+      const isChinese = language === "zh";
+      document.body.classList.toggle("zh", isChinese);
+      document.documentElement.lang = isChinese ? "zh-CN" : "en";
+      englishButton.setAttribute("aria-pressed", String(!isChinese));
+      chineseButton.setAttribute("aria-pressed", String(isChinese));
+      localStorage.setItem(languageKey, language);
+    }
+
+    englishButton.addEventListener("click", () => setLanguage("en"));
+    chineseButton.addEventListener("click", () => setLanguage("zh"));
+    setLanguage(localStorage.getItem(languageKey) === "zh" ? "zh" : "en");
+  </script>
+</body>
+</html>
